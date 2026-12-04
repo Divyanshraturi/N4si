@@ -99,25 +99,28 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Divyanshraturi&show_icons=true&hide_border=true&bg_color=050816&title_color=00D9FF&icon_color=8B5CF6&text_color=FFFFFF&ring_color=00D9FF" />
+<img src="https://github-readme-stats.vercel.app/api?username=Divyanshraturi&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Divyanshraturi&layout=compact&hide_border=true&bg_color=050816&title_color=00D9FF&text_color=FFFFFF" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Divyanshraturi&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
 
-<br/>
+<br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com/?user=Divyanshraturi&theme=transparent&hide_border=true&background=050816&stroke=00D9FF&ring=8B5CF6&fire=00D9FF&currStreakLabel=00D9FF" />
+<img src="https://streak-stats.demolab.com/?user=Divyanshraturi&theme=tokyonight&hide_border=true" width="80%" />
 
 </div>
 
+
 ---
+
 
 ## 🏆 GITHUB TROPHIES
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=Divyanshraturi&theme=matrix&no-frame=true&no-bg=true&margin-w=10" />
+<img src="https://github-profile-trophy.vercel.app/?username=Divyanshraturi&theme=tokyonight&no-frame=true&no-bg=true&column=4&margin-w=15" width="100%" />
 
 </div>
+
 
 ---
 
