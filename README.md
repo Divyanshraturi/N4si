@@ -95,35 +95,6 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 
 ---
 
-## 📡 GITHUB INTELLIGENCE
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Divyanshraturi&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Divyanshraturi&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com/?user=Divyanshraturi&theme=tokyonight&hide_border=true" width="80%" />
-
-</div>
-
-
----
-
-
-## 🏆 GITHUB TROPHIES
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Divyanshraturi&theme=tokyonight&no-frame=true&no-bg=true&column=4&margin-w=15" width="100%" />
-
-</div>
-
-
----
-
 ## 🐍 CONTRIBUTION MATRIX
 
 <div align="center">
