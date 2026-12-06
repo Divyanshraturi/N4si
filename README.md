@@ -97,11 +97,22 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 
 ## 🐍 CONTRIBUTION MATRIX
 
-<div align="center">
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Divyanshraturi&theme=react-dark&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph"/>
+</p>
 
-<img src="https://raw.githubusercontent.com/Divyanshraturi/Divyanshraturi/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation" />
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Divyanshraturi&theme=tokyonight&hide_border=true" width="100%" alt="GitHub Contribution Streak"/>
+</p>
 
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Divyanshraturi&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="165" alt="GitHub Statistics"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Divyanshraturi&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <i>BUILD ✳ LEARN ✳ EXPERIMENT ✳ CONTRIBUTE ✳ REPEAT</i>
+</p>
 
 ---
 
